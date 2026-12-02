@@ -58,7 +58,7 @@ Owners paste the server's admin password once and run the server from the Consol
 3. Open Driftwood and add the server's IP and port.
 4. Click **Connect**. How to Fish starts and joins the server.
 
-If Windows says Smart App Control blocked the installer, wait a day or two for Windows to recognize the new version and run it again, or turn Smart App Control off in Windows Security under App & browser control.
+If Windows says Smart App Control blocked the installer, wait a day or two for Windows to recognize the new version and run it again.
 
 If the app closes to update and then won't open, download `DriftwoodSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/Driftwood/releases/latest) and run it again.
 
