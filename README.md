@@ -82,7 +82,7 @@ This repo publishes the player app:
 
 - `DriftwoodSetup-<version>.exe`, the installer for players
 - `DriftwoodSetup-latest.exe`, the same installer at a download link that always points at the newest version
-- `Driftwood-Portable-v<version>.zip`, the app without an installer
+- `Driftwood-Portable-v<version>.zip`, the app without an installer. It doesn't update itself
 - `Driftwood-Launcher-Windows-x64-v<version>.zip`, the package the app downloads when it updates itself
 - `checksums.txt`, the SHA-256 of each file
 
@@ -113,7 +113,7 @@ Yes. In the app's World backups window, download a backup from the old server an
 Windows SmartScreen may show "Windows protected your PC" for a new app. Choose **More info**, then **Run anyway**. You can check the file against the release's `checksums.txt`.
 
 ### Does the app update itself?
-Yes. It checks for a new version when it starts and while it runs, and finishes the update once How to Fish is closed. Every update is signed, and the app won't install one that isn't. You can turn updates off in Settings.
+Yes, when you installed it with the installer. It checks for a new version when it starts and while it runs, and finishes the update once How to Fish is closed. Every update is signed, and the app won't install one that isn't. You can turn updates off in Settings.
 
 ### Is Linux supported?
 No. The app and the server are Windows only.
@@ -132,5 +132,5 @@ The documentation in this repo is MIT. The app and in-game runtime binaries atta
 
 ## Credits
 
-- [BepInEx](https://github.com/BepInEx/BepInEx), the Unity modding framework the server side runs on
+- [BepInEx](https://github.com/BepInEx/BepInEx), the Unity mod loader the join mod and the server run on
 - [Avalonia](https://avaloniaui.net/), the .NET UI framework used by the Driftwood app
