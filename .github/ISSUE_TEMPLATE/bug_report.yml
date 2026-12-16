@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: >
-        Bugs in the **dedicated server package** belong on
+        Bugs in **DriftwoodServer**, the server download, belong on
         [DriftwoodServer](https://github.com/HumanGenome/DriftwoodServer/issues).
         This repo is the Driftwood app players install.
   - type: input
@@ -13,7 +13,7 @@ body:
     attributes:
       label: Driftwood version
       description: Shown in the app's footer.
-      placeholder: "0.1.0"
+      placeholder: "v0.0.0"
     validations:
       required: true
   - type: input

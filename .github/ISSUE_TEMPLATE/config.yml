@@ -3,6 +3,6 @@ contact_links:
   - name: Security vulnerability
     url: https://github.com/HumanGenome/Driftwood/security/advisories/new
     about: Report privately, never as a public issue.
-  - name: Dedicated server package
+  - name: DriftwoodServer, the server download
     url: https://github.com/HumanGenome/DriftwoodServer/issues
-    about: Bugs in the server hosts run belong on DriftwoodServer.
+    about: Bugs in the server go to the DriftwoodServer repo.

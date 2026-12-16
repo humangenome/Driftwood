@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: >
-        Ideas for the **dedicated server package** belong on
+        Ideas for **DriftwoodServer**, the server download, belong on
         [DriftwoodServer](https://github.com/HumanGenome/DriftwoodServer/issues).
   - type: textarea
     id: problem
